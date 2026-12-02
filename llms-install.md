@@ -15,7 +15,7 @@ WeInc is a hosted remote MCP server. There is nothing to clone, build or run loc
 }
 ```
 
-2. Confirm the connection by listing tools. `initialize` and `tools/list` work without signing in; you should see 15 tools such as `start_website`, `find_templates` and `my_websites`.
+2. Confirm the connection by listing tools. `initialize` and `tools/list` work without signing in; you should see 33 tools such as `create_website`, `publish_website` and `my_websites`.
 3. The first time a tool needs the user's account, the client opens a WeInc OAuth sign-in in the browser. The user signs in (or creates a free account at https://we.inc). No other setup is needed.
 
-Nothing is built, changed or charged until the user confirms it inside WeInc.
+Sites start as private drafts; nothing goes public until the user says yes.
