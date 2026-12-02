@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.umairalisadaqat/weinc-instant",
+  "title": "Instant Website by WeInc",
+  "description": "A finished one-page website from a business name and one line, with a contact form and live link.",
+  "version": "1.0.0",
+  "websiteUrl": "https://we.inc",
+  "repository": { "url": "https://github.com/umairalisadaqat/weinc-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://my.we.inc/api/instant/mcp" } ]
+}

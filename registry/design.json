@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.umairalisadaqat/weinc-design",
+  "title": "Copy Any Design by WeInc",
+  "description": "Turn a public page or screenshot you like into your own website, with your own words.",
+  "version": "1.0.0",
+  "websiteUrl": "https://we.inc",
+  "repository": { "url": "https://github.com/umairalisadaqat/weinc-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://my.we.inc/api/design/mcp" } ]
+}

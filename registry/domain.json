@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.umairalisadaqat/weinc-domain",
+  "title": "Domain for Anything by WeInc",
+  "description": "Find an available domain, put a page or site on it, or forward it to any link.",
+  "version": "1.0.0",
+  "websiteUrl": "https://we.inc",
+  "repository": { "url": "https://github.com/umairalisadaqat/weinc-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://my.we.inc/api/domain/mcp" } ]
+}

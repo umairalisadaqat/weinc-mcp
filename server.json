@@ -2,21 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.umairalisadaqat/weinc",
   "title": "WeInc",
-  "description": "Manage WeInc AI website builder orgs: projects, publishing, custom domains, and previews.",
-  "version": "1.0.0",
+  "description": "Make a real website from a chat, publish it, put it on your domain, read enquiries and visits.",
+  "version": "1.2.0",
   "websiteUrl": "https://we.inc",
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://my.we.inc/api/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer token using your WeInc organization API key (wk_...) from the dashboard",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
-    }
-  ]
+  "repository": { "url": "https://github.com/umairalisadaqat/weinc-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://my.we.inc/api/mcp" } ]
 }

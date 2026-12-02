@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.umairalisadaqat/weinc-launch",
+  "title": "Business Launch Kit by WeInc",
+  "description": "Name a new business, check which web addresses are free, and put its first website live.",
+  "version": "1.0.0",
+  "websiteUrl": "https://we.inc",
+  "repository": { "url": "https://github.com/umairalisadaqat/weinc-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://my.we.inc/api/launch/mcp" } ]
+}
